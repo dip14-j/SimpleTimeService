@@ -93,13 +93,13 @@ curl http://localhost:8080/
 ### 1️⃣ Build the image
  
 ```bash
-docker build -t simple-time-service .
+docker build -t simpletimeservice:1.0.0 .
 ```
  
 ### 2️⃣ Run the container
  
 ```bash
-docker run -p 8080:8080 simple-time-service
+docker run -p 8080:8080 simpletimeservice:1.0.0
 ```
  
 ### 3️⃣ Test
@@ -107,7 +107,11 @@ docker run -p 8080:8080 simple-time-service
 ```bash
 curl http://localhost:8080/
 ```
+### Pull from dockerhub
  
+```bash
+docker pull dip424748/simpletimeservice:1.0.0
+```
 ---
  
 ## 🔐 Security Considerations
