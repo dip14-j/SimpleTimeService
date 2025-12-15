@@ -148,7 +148,7 @@ X-Forwarded-For
  
 ---
  
-## ⚠️ Important Notes
+## ⚠️ Important Notes 
  
 * JSON object key order is **not guaranteed**
 * Clients should access fields by name (`timestamp`, `ip`)
